@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Saved snapshots & recordings
+*.png
+*.jpg
+*.mp4
+*.avi
+
+# IDE / OS
+.vscode/
+.DS_Store
+*~
