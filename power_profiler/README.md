@@ -7,7 +7,7 @@ Measures FRDM-MCXN236 + OV7670 power draw and energy per frame using the main di
 The USB-C power monitor is a standalone inline meter with **no PC/USB data telemetry**, so the script cannot read electrical values directly from the meter:
 
 * **Automatic (script):** Times the workload precisely, counts frames, calculates FPS and USB throughput, computes power/energy metrics, and appends results to `power_profiler/power_log.csv`.
-* **Manual (user):** When the timer finishes, the script prompts you to type **Voltage (`V`)**, **Current (`A`)**, and **Energy (`mWh`)** straight from **Page 1** of the KWS-2303C screen.
+* **Manual (user):** When the timer finishes, the script prompts you to type **Voltage (`V`)**, **Current (`A`)**, and **Energy (`mWh`)** straight from **Page 1** of the USB-C power monitor screen.
 
 ## 1. Hardware Setup
 
